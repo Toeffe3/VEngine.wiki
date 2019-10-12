@@ -9,6 +9,9 @@ Heres a list over all functions:
 * `unloop()`
 * `framerate()`
 
+Variables
+* `frame`
+
 **VCanvas:**
 * `static createCanvas()`
 * `fill()`
