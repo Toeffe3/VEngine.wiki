@@ -44,7 +44,22 @@ Variables
 * `static add()`
 
 **VObject:**
-* `()`
-* `()`
-* `()`
-* `()`
+* `addPoint()`
+* `rotate()`
+* `translate()`
+* `drawTo()`
+* `static simpel()`
+* `simpel()`
+
+**SimpelObject:**
+* `point()`
+
+**VPoint:**
+* `translate()`
+* `offset()`
+* `copy()`
+* `victor()`
+* `static victor()`
+* `static distance()`
+* `static distance()`
+* `distance()`
