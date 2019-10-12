@@ -42,3 +42,9 @@ Variables
 * `drawTo()`
 * `add()`
 * `static add()`
+
+**VObject:**
+* `()`
+* `()`
+* `()`
+* `()`
