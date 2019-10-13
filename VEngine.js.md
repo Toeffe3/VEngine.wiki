@@ -2,7 +2,7 @@
 
 VEngine.js is the main libaray, containing functions to executing loops.
 
-***
+## Functions
 
 > **Create a sceene** _- Require VSceene.js_
 
@@ -58,3 +58,11 @@ VEngine.js is the main libaray, containing functions to executing loops.
 ### `unloop()`
 
 >     return: undefined
+
+***
+
+## Variables
+
+### `frame`
+
+>     The current numbers of frames executed
