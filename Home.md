@@ -2,8 +2,9 @@ Welcome to the VEngien wiki!
 
 Heres a list over all functions:
 
-**VEngine:**
-* `createCanvas()`
+**[VEngine.js](https://github.com/Toeffe3/VEngine/wiki/VEngine.js):**
+* `createScene()`
+* `run()`
 * `load()`
 * `loop()`
 * `unloop()`
